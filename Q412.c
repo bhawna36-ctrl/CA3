@@ -1,4 +1,7 @@
-char **answer;
+/**
+ * Note: The returned array must be malloced, assume caller calls free().
+ */
+char** fizzBuzz(int n, int* returnSize) {char **answer;
     *returnSize=n;
     answer=(char**)malloc (*returnSize * sizeof(char*));
     for (int i=0;i<n;i++)
@@ -21,4 +24,5 @@ char **answer;
             sprintf(answer[i],"%d",i+1);
         }
     }
-    return answer;
+    return answer; 
+}
