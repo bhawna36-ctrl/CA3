@@ -1,4 +1,4 @@
-Q125:
+
 bool isPalindrome(char* s) {
 
     int left = 0;
