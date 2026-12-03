@@ -1,4 +1,4 @@
-Q238:
+
 int* productExceptSelf(int* nums, int numsSize, int* returnSize) {
     int* answer = malloc(numsSize * sizeof(int));
 
