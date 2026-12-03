@@ -7,3 +7,6 @@ int numIdenticalPairs(int* nums, int numsSize) {
             if (nums[i] == nums[j]) {
                 pairs++;
             }
+        }
+    }
+}
